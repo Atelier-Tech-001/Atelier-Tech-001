@@ -4,8 +4,8 @@
 
 ### We build software that works. Clean, scalable, and delivered on time.
 
-[![Hire us on Upwork](https://img.shields.io/badge/Hire%20us-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](mailto:contact@atelier-tech.dev)
-[![Available for freelance](https://img.shields.io/badge/Status-Available%20for%20hire-brightgreen?style=for-the-badge)](mailto:contact@atelier-tech.dev)
+[![Hire us on Upwork](https://img.shields.io/badge/Hire%20us-Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](mailto:atelliertech@gmail.com)
+[![Available for freelance](https://img.shields.io/badge/Status-Available%20for%20hire-brightgreen?style=for-the-badge)](mailto:atelliertech@gmail.com)
 
 </div>
 
@@ -84,7 +84,7 @@ We work on **hourly contracts** via GitHub, Upwork, or direct agreement.
 
 | Channel | Link |
 |---|---|
-| Email | [contact@atelier-tech.dev](mailto:contact@atelier-tech.dev) |
+| Email | [atelliertech@gmail.com](mailto:atelliertech@gmail.com) |
 | GitHub Discussions | [Open a discussion](../../discussions) |
 
 > We usually respond within 24 hours on business days.
